@@ -1,8 +1,8 @@
-# Adaptive
+# Adaptive Bayesian Quantum Estimation
 
 
 
-# Prior Class
+# Classes
 
 
-# 
+# utils
