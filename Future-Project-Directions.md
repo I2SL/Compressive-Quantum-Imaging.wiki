@@ -4,8 +4,12 @@ The following is a living list of open questions and potential research directio
 > Procedural construction of an efficient (rapidly saturating) QFI-achieving modal basis for a general apertures by optimizing CFI contributions from each mode via calculus of variations with physicality and orthogonality constraints. QFI in this case is for the separation distance in the 2-point source problem.
 
 > Calculate the 2-point source separation CFI for a general multi-aperture systems. What insights do we glean regarding the optimal sub-aperture arrangement?
+
 > Applying modal imaging to light deflected by gravitational lensing.
-> Prove the implications of 2-point-source super-resolutin to generalized imaging.
+
+> Prove the implications of 2-point-source super-resolution to constellation imaging.
+
+> Classification problem of determining the number of point sources in a scene using the Holevo Bound.
 
 **Computational Projects:**
 > Deep learning methods for task-specific mode design. 
