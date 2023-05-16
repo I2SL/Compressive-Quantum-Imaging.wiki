@@ -16,6 +16,9 @@ of the Object Location](https://arxiv.org/abs/1908.01996)
 
 - [Matlin - Imaging arbitrary incoherent source distributions with near quantum-limited resolution](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857210/)
 
+- [Yuen and Lax - Multiple-Parameter Quantum Estimation and
+Measurement of Non-self-adjoint Observables](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=1055103)
+
 # Resources on Compressive Sensing
 - [Ji and Carin - Bayesian Compressive Sensing](https://ieeexplore.ieee.org/document/4524050) provides an ideal derivation of the adaptive bayesian sensing scheme with sparsity priors. The authors explore a special case involving conjugate likelihoods and priors.
 - [Brunton - Sparsity and Compression](https://www.youtube.com/watch?v=Dt2WYkqZfbs&list=PLMrJAkhIeNNRHP5UA-gIimsXLQyHXxRty) is a fantastic YouTube playlist that goes over the theory of compressive sensing and implementations that show how this theory is leveraged to recover target signals from measurements.
