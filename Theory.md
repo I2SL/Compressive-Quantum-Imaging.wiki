@@ -2,8 +2,7 @@
 
 We describe the quantum mechanical state of a normalized intensity distribution $f(\mathbf{R})$ at the object plane with coordinates $\mathbf{R} = [X,Y]$ as a single-photon density operator (mixed state),
 
-$$\hat{\rho} = \int f(\mathbf{R}) \ket{\psi(\mathbf{R})}\bra{\psi(\mathbf{R})}d^{2}\mathbf{R}$$
-
+$$\hat{\rho} = \int f(\mathbf{R}) \ket{\psi(\mathbf{R})\bra{\psi(\mathbf{R})}d^{2}\mathbf{R}$$
 
 where
 
